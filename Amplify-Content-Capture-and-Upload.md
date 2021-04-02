@@ -5,11 +5,6 @@
 
 ## Mounted
 
-### this.setView('devices')
-
-This sets the starting view to the devices list.
-This can be defined when loading the component by setting the ‘view’ property.
-
 ### this.initDevices()
 
 This determines the devices available to the browser and loads the device list.
@@ -32,3 +27,6 @@ Provides the ability to record video and take snapshots of computer screens.
 
 ## Data
 * view: 'devices' - Sets the default view to the devices view.
+* cameras: [] - Array of camera devices found
+* deviceId: null - The current selected camnera device id
+* user: {} - Amplify user
