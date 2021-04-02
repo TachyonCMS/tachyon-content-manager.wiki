@@ -1,7 +1,8 @@
-## Properties
+## Props
 
 * view - which view to load, default: 'devices'
 * cameras - empty array to hold list of camera devices
+* resolution: null - define a custom video resolution
 
 ## Mounted
 
@@ -14,6 +15,15 @@ If only one device is available it is automatically selected.
 We only need to load the top level components for each input method, those components will use additional shared components to create the views.
 
 ### FileUploader
+
+## Methods
+
+### async initDevices() 
+
+* Use legacy media device support if needed.
+* Test video support
+* Load available cameras
+
 
 Supports uploading local files of any kind.
 
